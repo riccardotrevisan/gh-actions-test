@@ -1,4 +1,7 @@
 # gh-actions-test
+
+[![CI](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/python-app.yml/badge.svg)](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/python-app.yml)
+
 Repository used to test GitHub Actions.
 
 It contains a small FastAPI microservice with simulated sensor temperatures.
