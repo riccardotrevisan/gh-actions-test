@@ -6,6 +6,9 @@ dependencies = [
     "fastapi[standard]>=0.165.2",
 ]
 
+[tool.fastapi]
+entrypoint = "app.main:app"
+
 [dependency-groups]
 dev = [
     "httpx2",

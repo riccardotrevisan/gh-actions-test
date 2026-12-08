@@ -13,8 +13,10 @@ uv sync
 ## Run
 
 ```bash
-uv run uvicorn app.main:app --reload
+uv run fastapi dev
 ```
+
+The app location is set under `[tool.fastapi]` in `pyproject.toml`.
 
 Interactive docs: <http://127.0.0.1:8000/docs> (or <http://127.0.0.1:8000/redoc>).
 
@@ -42,4 +44,21 @@ curl -X POST http://127.0.0.1:8000/forecast/json -H 'Content-Type: application/j
 
 ```bash
 uv run pytest -v
+```
+
+## Deploy
+`requirements.txt` pins the runtime dependencies from `uv.lock`, for deploying without uv:
+
+```bash
+pip install -r requirements.txt
+```
+
+```bash
+fastapi run
+```
+
+Don't edit it by hand. Regenerate it after changing dependencies:
+
+```bash
+uv export --locked --no-dev --no-emit-project -o requirements.txt
 ```
