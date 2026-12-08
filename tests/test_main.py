@@ -45,7 +45,7 @@ def test_get_temperature_missing_sensor():
 def test_forecast(path, body, sensor, hours, expected):
     payload = {"sensor_number": sensor, "hours_ahead": hours}
 
-    response = client.post(path, **{body: payload}) # type: ignore
+    response = client.post(path, **{body: payload})  # type: ignore
 
     assert response.status_code == 200
     assert response.json() == {**payload, "temperature": expected}
@@ -61,7 +61,7 @@ def test_forecast_invalid(path, body, payload):
 
 @pytest.mark.parametrize("path, body", [("/forecast/form", "json"), ("/forecast/json", "data")])
 def test_forecast_wrong_content_type(path, body):
-    response = client.post(path, **{body: {"sensor_number": 4, "hours_ahead": 3}}) # type: ignore
+    response = client.post(path, **{body: {"sensor_number": 4, "hours_ahead": 3}})  # type: ignore
 
     assert response.status_code == 422
 
