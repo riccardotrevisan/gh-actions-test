@@ -1,6 +1,6 @@
 # gh-actions-test
 
-[![CI](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/python-app.yml/badge.svg)](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/python-app.yml)
+[![CI](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/ci.yml/badge.svg)](https://github.com/riccardotrevisan/gh-actions-test/actions/workflows/ci.yml)
 
 Repository used to test GitHub Actions.
 
